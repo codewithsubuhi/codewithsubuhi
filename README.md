@@ -1,4 +1,8 @@
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2193b0,100:6dd5ed&height=180&section=header&text=Subuhi%20Khan&fontSize=45&fontColor=ffffff&fontAlignY=40&desc=AI%20%26%20ML%20Learner&descAlignY=65&descSize=18" width="100%" />
+</p>
+
 # Hi, I'm Subuhi Khan! 👋
 
 ### B.Tech CSE (AI & ML) Student
