@@ -1,4 +1,6 @@
-
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2193b0,100:6dd5ed&height=180&section=header&text=Subuhi%20Khan&fontSize=45&fontColor=ffffff&fontAlignY=40&desc=AI%20and%20ML%20Learner&descAlignY=65&descSize=18" width="100%" />
+</p>
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2193b0,100:6dd5ed&amp;height=180&amp;section=header&amp;text=Subuhi%20Khan&amp;fontSize=45&amp;fontColor=ffffff&amp;fontAlignY=40&amp;desc=B.Tech%20CSE%20%7C%20AI%20%26%20ML%20Student&amp;descAlignY=65&amp;descSize=17" width="100%" />
