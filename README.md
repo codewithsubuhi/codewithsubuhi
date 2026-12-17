@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**codewithsubuhi/codewithsubuhi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Subuhi Khan! 👋
 
-Here are some ideas to get you started:
+### B.Tech CSE (AI & ML) Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Learning Python and Machine Learning.
+
+🌱 Exploring Data Analysis and AI/ML.
+
+🔭 Building practical programming projects.
+
+## 🛠️ My Tech Stack
+
+![Python](https://img.shields.io/badge/Python-blue?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-blue?logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-black?logo=plotly&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-orange?logo=scikitlearn&logoColor=white)
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=codewithsubuhi&show_icons=true&theme=radical)
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=codewithsubuhi&theme=radical)
+
+## 🌐 Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/subuhi-khan-b78131399/)
