@@ -23,16 +23,18 @@
 
 ## 💻 MY TECH STACK
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" />
-</p>
+<div align="center">
 
-<p align="center">
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" />
+
+<br/><br/>
+
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" />
 <img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&amp;logo=plotly&amp;logoColor=black" />
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" />
-</p>
+
+</div>
 
 ---
 
@@ -68,6 +70,8 @@
 <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&amp;logo=github" />
 </a>
 
-### ✨ Keep Learning | Keep Building ✨
+<br/><br/>
+
+### ✨ KEEP LEARNING | KEEP BUILDING ✨
 
 </div>
